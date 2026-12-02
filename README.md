@@ -1,8 +1,8 @@
 # 👋 AI Service Developer
 
-> **AI 기능을 실제 서비스로 만들어 운영까지 책임지는 개발자입니다.**<br>
-> 음성인식(STT)으로 시작해, 지금은 **LLM · RAG · 에이전트를 기존 시스템에 붙여 현장에서 돌아가는 솔루션**을 만듭니다.<br>
-> 공공기관 콜센터에 다국어 실시간 STT를 구축·납품했고, 폐쇄망 환경의 설계부터 운영까지 직접 맡아 왔습니다.
+> **공공 AI 사업에서 AI 서비스를 설계부터 구축·납품·운영까지 맡아 온 개발자입니다.**<br>
+> 한국관광공사·외교부 콜센터 사업에서 **LLM 통화 요약, 상담 지식 RAG, AI API 게이트웨이, 실시간 상담 지원** 등<br>
+> 현장 업무에 바로 붙는 AI 서비스를 만들었고, 폐쇄망·공공기관 환경의 제약 안에서 끝까지 운영해 왔습니다.
 
 [![Email](https://img.shields.io/badge/Email-choi.debugs.y@gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:choi.debugs.y@gmail.com)
 <!-- TODO: 블로그·LinkedIn이 있으면 뱃지 1~2개 추가 -->
@@ -13,12 +13,12 @@
 
 | 영역 | 하는 일 |
 |:--|:--|
-| 🤖 **LLM · 에이전트 서비스** | LangGraph 기반 답변·검증 에이전트, MCP 툴 서버, 프롬프트 캐싱·비용 통제 |
-| 🔎 **RAG · 지식 구축** | 정형 조회 + Graph RAG 하이브리드 검색, 상담 기록 → 지식 자동 축적 |
-| 🛡️ **AI 품질 · 보안** | 골든셋 평가, 매일 자동 채점 + 사람 승인(HITL), 탈옥·프롬프트 인젝션·개인정보 방어 |
-| 🎙️ **음성 AI** | 8개 언어 실시간 STT, 언어 판별(LID) 파인튜닝, 화자 구분, 실시간 Voice Agent(VAD·턴 감지·STT/TTS) |
-| 🧪 **모델 학습** | 도메인 데이터 파인튜닝, 소형 LLM QLoRA 학습, 학습 데이터 합성·자동 검증 |
-| ⚙️ **서비스 · 인프라** | AI API 게이트웨이, 관리자 시스템, Docker 배포, 폐쇄망 서버 구축·운영 |
+| 🧩 **AI 서비스 구축** | 기존 업무 시스템에 AI 기능을 붙여 납품 — LLM 통화 요약, 녹취 관리, 실시간 상담 화면, 사내 KMS 연동 |
+| 🔀 **LLM 플랫폼** | AI API 게이트웨이(서비스별 키 관리 · LLM 라우팅), sLLM 온프레미스 서빙, 프롬프트 설계 · 비용 통제 |
+| 🔎 **RAG · 지식 구축** | 상담 기록 → LLM 대표질의·답변 생성 · 평가 → RAG 자동 환류, 정형 조회 + Graph RAG 하이브리드 검색 |
+| 🤖 **에이전트** | LangGraph 답변 · 검증 에이전트, MCP 툴 서버, 음성으로 대화하는 Voice Agent |
+| 🛡️ **AI 품질 · 보안** | 골든셋 평가, 매일 자동 채점 + 사람 승인(HITL), 탈옥 · 프롬프트 인젝션 · 개인정보 방어 |
+| ⚙️ **납품 · 운영** | 요구사항 분석 · 기능설계서 작성, 폐쇄망 서버 구축 · 배포, 2선 기술지원 |
 
 ---
 
@@ -49,11 +49,11 @@
 
 | | 프로젝트 | 기간 | 맡은 일 |
 |:--:|:--|:--|:--|
-| 🟢 | **1330 상담시스템 유지보수** | 2026.06 ~ | 음성인식·통계분석 시스템 2선 기술지원 |
-| ✅ | **1330 관광통역안내 STT·RAG 기능개선** | 2026.10 ~ 2026.12 | LID 도메인 파인튜닝, VAD 튜닝, 화자별 나이·성별 추정, STT → RAG 지식 환류 배치 |
-| ✅ | **한국관광공사 AI 콜인프라 교체** | 2026.09 ~ 2026.11 | AI API 게이트웨이(키 관리·LLM 라우팅), 녹취관리 시스템 개발·납품 |
-| ✅ | **한국관광공사 1330 관광안내콜센터** | 2025.08 ~ 2026.02 | 8개 언어 실시간 STT 구축·운영 (LID · 화자 구분 · 후처리) |
-| ✅ | **외교부 영사콜센터** | 2025.08 ~ 2025.12 | 한/영 실시간 STT 구축·운영 |
+| 🟢 | **1330 상담시스템 유지보수** | 2026.06 ~ | 상담 AI 솔루션 2선 기술지원 · 운영 |
+| ✅ | **1330 관광통역안내 STT·RAG 기능개선** | 2026.10 ~ 2026.12 | 통화 기록을 상담 RAG 지식으로 자동 환류하는 일배치(LLM 생성 · 평가 · 임베딩 등록), 음성 분석 고도화 · 기능설계서 작성 |
+| ✅ | **한국관광공사 AI 콜인프라 교체** | 2026.09 ~ 2026.11 | AI API 게이트웨이(키 관리 · LLM 라우팅), 녹취관리 시스템(LLM 통화 요약 · 실시간 청취) 개발 · 납품 |
+| ✅ | **한국관광공사 1330 관광안내콜센터** | 2025.08 ~ 2026.02 | 8개 언어 실시간 상담 지원 서비스 구축 · 운영 (음성 인식 · 언어 판별 · 후처리) |
+| ✅ | **외교부 영사콜센터** | 2025.08 ~ 2025.12 | 실시간 상담 지원 서비스 구축 — 상담 화면 실시간 전사, sLLM(Gemma3) 보정 · 번역, KMS 연동 |
 
 <!-- TODO: 공개 가능한 수치가 있으면 '맡은 일' 끝에 1개씩 (예: LID 정확도 xx% → yy%, 처리 지연 x초 → y초) -->
 
@@ -65,9 +65,8 @@
 |:--|:--|
 | **LLM · Agent** | ![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square&logo=langchain&logoColor=white) ![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white) ![MCP](https://img.shields.io/badge/MCP-000000?style=flat-square) ![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=flat-square) ![Ollama](https://img.shields.io/badge/Ollama_(Gemma3)-000000?style=flat-square&logo=ollama&logoColor=white) |
 | **RAG** | ![LightRAG](https://img.shields.io/badge/LightRAG-6A1B9A?style=flat-square) ![pgvector](https://img.shields.io/badge/pgvector-4169E1?style=flat-square&logo=postgresql&logoColor=white) ![Reranker](https://img.shields.io/badge/bge--reranker-FFD21E?style=flat-square&logo=huggingface&logoColor=black) |
-| **Speech AI** | ![Whisper](https://img.shields.io/badge/Whisper-412991?style=flat-square) ![ECAPA-TDNN](https://img.shields.io/badge/ECAPA--TDNN-FF6F00?style=flat-square) ![Silero VAD](https://img.shields.io/badge/Silero_VAD-2E7D32?style=flat-square) ![ElevenLabs](https://img.shields.io/badge/ElevenLabs-000000?style=flat-square&logo=elevenlabs&logoColor=white) |
-| **ML** | ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white) ![Hugging Face](https://img.shields.io/badge/Hugging_Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black) ![CTranslate2](https://img.shields.io/badge/CTranslate2-1F6FEB?style=flat-square) ![Unsloth](https://img.shields.io/badge/Unsloth_(QLoRA)-1F6FEB?style=flat-square) |
 | **Backend · Frontend** | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white) ![Java](https://img.shields.io/badge/Java-007396?style=flat-square&logo=openjdk&logoColor=white) ![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white) ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white) |
+| **AI Model** | ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white) ![Hugging Face](https://img.shields.io/badge/Hugging_Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black) ![Unsloth](https://img.shields.io/badge/Unsloth_(QLoRA)-1F6FEB?style=flat-square) ![Whisper](https://img.shields.io/badge/Whisper_(STT)-412991?style=flat-square) ![ElevenLabs](https://img.shields.io/badge/ElevenLabs_(TTS)-000000?style=flat-square&logo=elevenlabs&logoColor=white) |
 | **Data · Infra** | ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white) ![MariaDB](https://img.shields.io/badge/MariaDB-003545?style=flat-square&logo=mariadb&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white) ![Nginx](https://img.shields.io/badge/Nginx-009639?style=flat-square&logo=nginx&logoColor=white) ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black) ![Grafana](https://img.shields.io/badge/Grafana-F46800?style=flat-square&logo=grafana&logoColor=white) |
 | **AI Dev Tools** | ![Claude Code](https://img.shields.io/badge/Claude_Code-D97757?style=flat-square&logo=anthropic&logoColor=white) |
 
